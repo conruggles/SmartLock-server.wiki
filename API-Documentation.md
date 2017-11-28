@@ -5,12 +5,12 @@ The server is just a REST API, and doesn't serve any content. This documentation
 ## Table of Contents
 * [Error Codes](#error-codes)
 * [Endpoints](#endpoints)
-  * [/login](#/login)
-  * [/signup](#/signup)
-  * [/add_user_to_lock](#/add_user_to_lock)
-  * [/num_inside_users](#/num_inside_users)
-  * [/open_lock](#/open_lock)
-  * [/close_lock](#/close_lock)
+  * [/login](#login)
+  * [/signup](#signup)
+  * [/add_user_to_lock](#add_user_to_lock)
+  * [/num_inside_users](#num_inside_users)
+  * [/open_lock](#open_lock)
+  * [/close_lock](#close_lock)
 
 ## Error Codes
 Defined as `[err_cd]` in this documentation, a successful response will always have an error code of `0`, and other codes are as follows:
