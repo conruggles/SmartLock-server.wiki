@@ -30,7 +30,7 @@ Defined as `[err_cd]` in this documentation, a successful response will always h
       "error": 0, 
       "data": {
         "user_id": [integer], 
-        "lock_id": [integer]
+        "lock_id": [integer] NOTE: this will be -1 if the user doesn't have access to any locks
       }
     }
 
@@ -49,7 +49,7 @@ Defined as `[err_cd]` in this documentation, a successful response will always h
       "error": 0, 
       "data": {
         "user_id": [user_id], 
-        "lock_id": [integer]
+        "lock_id": [integer] NOTE: this will be -1 if the user doesn't have access to any locks
       }
     }
 
