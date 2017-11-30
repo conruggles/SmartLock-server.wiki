@@ -29,16 +29,8 @@ Defined as `[err_cd]` in this documentation, a successful response will always h
     {
       "error": 0, 
       "data": {
-        "user_id": [user_id], 
-        "locks": [
-          {
-            "lock_id": [lock_id]
-          },
-          {
-            "lock_id": [lock_id]
-          },
-          ...
-        ]
+        "user_id": [integer], 
+        "lock_id": [integer]
       }
     }
 
@@ -57,15 +49,7 @@ Defined as `[err_cd]` in this documentation, a successful response will always h
       "error": 0, 
       "data": {
         "user_id": [user_id], 
-        "locks": [
-          {
-            "lock_id": [lock_id]
-          },
-          {
-            "lock_id": [lock_id]
-          },
-          ...
-        ]
+        "lock_id": [integer]
       }
     }
 
@@ -87,9 +71,9 @@ Defined as `[err_cd]` in this documentation, a successful response will always h
 
 ### /num_inside_users
 * Method
-  * `GET`
+  * `POST`
 * URL Parameters
-  * None
+  * `user_id=[integer]`
 * Success Response
   * `{ "error": 0, "data": [integer] }`
 * Error Response
